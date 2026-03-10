@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Wireless Mouse",
+        "price": 25
+    },
+    {
+        "name": "Mechanical Keyboard",
+        "price": 75
+    },
+    {
+        "name": "USB-C Hub",
+        "price": 40
+    },
+    {
+        "name": "Monitor Stand",
+        "price": 120
+    }
+]
